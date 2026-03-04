@@ -1,16 +1,124 @@
-# React + Vite
+# ✈️ Flight Ticket Booking System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **Flight Ticket Booking Web Application** built using **React, Vite, and Firebase**.
+This application allows users to search flights, view available options, and simulate ticket booking through a responsive web interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+* 🔍 Search flights between locations
+* 📅 Select travel date
+* ✈️ View available flights
+* 🧾 Booking interface simulation
+* 🔐 Firebase authentication (Google Sign-In)
+* ☁️ Firebase hosting deployment
+* 📱 Responsive UI for desktop and mobile
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Frontend
+
+* React.js
+* Vite
+* HTML5
+* CSS3
+* JavaScript
+
+Backend / Services
+
+* Firebase Authentication
+* Firebase Hosting
+* Firebase Database
+
+---
+
+## 📂 Project Structure
+
+```
+flight-booking-app
+│
+├── public
+├── src
+│   ├── components
+│   ├── pages
+│   ├── firebase
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── package.json
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/yourusername/flight-booking-app.git
+```
+
+Go to the project directory
+
+```bash
+cd flight-booking-app
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the development server
+
+```bash
+npm run dev
+```
+
+---
+
+## 🌐 Live Demo
+
+Deployed using Firebase Hosting
+
+```
+https://your-project-name.web.app
+```
+
+---
+
+## 📸 Screenshots
+
+Add screenshots of:
+
+* Home Page
+* Flight Search
+* Booking Page
+
+---
+
+## 📈 Future Improvements
+
+* Real flight API integration
+* Payment gateway integration
+* Seat selection system
+* Booking history dashboard
+
+---
+
+## 👨‍💻 Author
+
+Manohar
+B.Tech CSE Student
+Project developed as part of learning **React and Firebase**
+
+---
+
+## 📜 License
+
+This project is open-source and available for educational purposes.
